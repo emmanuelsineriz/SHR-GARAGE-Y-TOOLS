@@ -1,1 +1,1 @@
-{"ok": false, "error": "Solo pude leer 0 productos: la página cambió o la clave no abrió el catálogo. No se actualizó nada.", "fecha": "2026-11-28T16:10:37Z"}
+{"ok": false, "error": "No pude conectar con elgasolero.com: HTTPSConnectionPool(host='www.elgasolero.com', port=443): Max retries exceeded with url: /catalogo2024_publico.php (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)')))", "fecha": "2026-11-29T09:03:46Z"}
